@@ -1,2 +1,5 @@
 
 venv/
+nba_cache/
+
+nba_api_tests.py
