@@ -28,13 +28,13 @@ def get_headers():
 
 def cached_nba_request(
     endpoint_class,
-    ttl: [int | None] = 30 * 24 * 3600,
     retries: int = 3,
     retry_delay: int = 2,
     backoff: int = 2,
     timeout: int = 30,
     headers: [dict | None] = None,
     proxy: [str | list | None] = None,
+    ttl: [int | None] = 30 * 24 * 3600,
     force_refresh: bool = False,
     no_store: bool = False,
     **kwargs
