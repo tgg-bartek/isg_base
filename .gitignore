@@ -6,3 +6,6 @@ nba_cache/
 __pycache__/
 .idea/
 nba_api_tests.py
+*_pending.py
+
+nba_api_template.py

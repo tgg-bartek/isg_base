@@ -31,7 +31,7 @@ def cached_nba_request(
     retries: int = 3,
     retry_delay: int = 2,
     backoff: int = 2,
-    timeout: int = 30,
+    timeout: int = 10,
     headers: [dict | None] = None,
     proxy: [str | list | None] = None,
     ttl: [int | None] = 30 * 24 * 3600,
