@@ -1,5 +1,8 @@
 
 venv/
 nba_cache/
-
+*.pyc
+*.log
+__pycache__/
+.idea/
 nba_api_tests.py
